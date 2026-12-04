@@ -30,3 +30,25 @@ Collection of GitHub projects for video montage/editing and photo styles/presets
 | synaptic-lightroom-presets | Library of Lightroom develop presets (archived, not maintained). | https://github.com/xsynaptic/synaptic-lightroom-presets |
 
 Licenses belong to each original author. Check each repo before reuse. الرخص بتاعة اصحاب المشاريع الاصلية.
+
+## Free LUTs and styles (files in this repo) / ستايلات ولوتس مجانية
+
+These are not forks. The files are here, with the license of each one.
+
+| Folder | What it is / ايه ده | License | Original |
+|---|---|---|---|
+| [luts/slaycamera](luts/slaycamera) | 5 cinematic .cube LUTs (amber, fade, neon, film, portrait). 5 لوتس سينمائية | CC BY 4.0, credit slay (slaycamera.com) | https://github.com/slaycamera/luts |
+
+More free, openly licensed picks (linked only, not copied yet):
+
+| Name | What it is | License | Link |
+|---|---|---|---|
+| xfade-easing | FFmpeg transitions with easing | MIT | https://github.com/scriptituk/xfade-easing |
+| videoTransitions | WebGL video transitions | MIT | https://github.com/akella/videoTransitions |
+| video-transitions | Transition effects | MIT | https://github.com/johnmilner/video-transitions |
+| titlecard | Masked title reveal animations | MIT | https://github.com/opensverige/titlecard |
+| emile-packs | Video filters and transitions packs | MIT | https://github.com/EmileFilm/emile-packs |
+| cameraluts | LUT set | MIT | https://github.com/cgardev/cameraluts |
+| rodaje-filtros | 13 color filter presets (JSON) | CC0 | https://github.com/Dathinel/rodaje-filtros |
+
+Left out: remotion-templates (no license stated), m-mode-luts (mixed per-file licenses).
