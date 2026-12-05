@@ -42,6 +42,7 @@ These are not forks. The files are here, with the license of each one.
 | [transitions/gl-transitions](transitions/gl-transitions) | 12 GLSL transitions (zoom, glitch, burn, mosaic, ripple...). ١٢ ترانزيشن | MIT | https://github.com/gl-transitions/gl-transitions |
 | [luts/cameraluts](luts/cameraluts) | 4 Sony log / HLG to Rec.709 conversion LUTs (A7 III, A7 IV). لوتس تحويل سوني | MIT | https://github.com/cgardev/cameraluts |
 | [grain/rcs-film-grain](grain/rcs-film-grain) | Film grain for DaVinci Resolve (DCTL) + WebGL version. حبيبات فيلم | MIT | https://github.com/pg0/rcs-film-grain |
+| [sfx/stingers](sfx/stingers) | 12 sound stingers: whooshes, risers, hits, logo sting (WAV). ١٢ صوت للمونتاج | CC0 1.0 | https://github.com/wyzowl/sfx-kit |
 
 More free, openly licensed picks (linked only, not copied yet):
 
