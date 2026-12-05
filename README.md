@@ -38,6 +38,7 @@ These are not forks. The files are here, with the license of each one.
 | Folder | What it is / ايه ده | License | Original |
 |---|---|---|---|
 | [luts/slaycamera](luts/slaycamera) | 5 cinematic .cube LUTs (amber, fade, neon, film, portrait). 5 لوتس سينمائية | CC BY 4.0, credit slay (slaycamera.com) | https://github.com/slaycamera/luts |
+| [luts/dji-blockbuster](luts/dji-blockbuster) | 4 DJI D-Cinelike / Normal "Blockbuster" .cube LUTs. ٤ لوتس بلكباستر لتصوير DJI | CC0 1.0 | https://github.com/IRCGraphic/D-Cinelike-and-Normal-Blockbuster-LUTs |
 
 More free, openly licensed picks (linked only, not copied yet):
 
@@ -50,5 +51,7 @@ More free, openly licensed picks (linked only, not copied yet):
 | emile-packs | Video filters and transitions packs | MIT | https://github.com/EmileFilm/emile-packs |
 | cameraluts | LUT set | MIT | https://github.com/cgardev/cameraluts |
 | rodaje-filtros | 13 color filter presets (JSON) | CC0 | https://github.com/Dathinel/rodaje-filtros |
+| gl-transitions | Open collection of 100+ GLSL video transitions (usable in ffmpeg/Remotion/WebGL) | MIT | https://github.com/gl-transitions/gl-transitions |
+| rodaje-titulos | Title, lower-third and karaoke text styles (JSON) | CC0 | https://github.com/Dathinel/rodaje-titulos |
 
-Left out: remotion-templates (no license stated), m-mode-luts (mixed per-file licenses).
+Left out: remotion-templates (no license stated), m-mode-luts (mixed per-file licenses), free-lut-mega-vault (no license stated).
