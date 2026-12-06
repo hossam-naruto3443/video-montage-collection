@@ -44,6 +44,7 @@ These are not forks. The files are here, with the license of each one.
 | [grain/rcs-film-grain](grain/rcs-film-grain) | Film grain for DaVinci Resolve (DCTL) + WebGL version. حبيبات فيلم | MIT | https://github.com/pg0/rcs-film-grain |
 | [sfx/stingers](sfx/stingers) | 12 sound stingers: whooshes, risers, hits, logo sting (WAV). ١٢ صوت للمونتاج | CC0 1.0 | https://github.com/wyzowl/sfx-kit |
 | [titles/drift-assets](titles/drift-assets) | 11 animated title and lower-third presets (Lottie JSON). ١١ عنوان وتيرس متحرك | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
+| [fx/glitch-core](fx/glitch-core) | 12 glitch, VHS, CRT and retro GLSL shaders. ١٢ شيدر جليتش وريترو | MIT | https://github.com/samplemaple/glitch-core |
 
 More free, openly licensed picks (linked only, not copied yet):
 
