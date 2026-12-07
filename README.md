@@ -48,6 +48,7 @@ These are not forks. The files are here, with the license of each one.
 | [callouts/drift-assets](callouts/drift-assets) | 12 animated callouts: arrows, scribbles, badges, bubbles (Lottie JSON). ١٢ كالآوت متحرك | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
 | [reactions/drift-assets](reactions/drift-assets) | 12 animated reaction emojis (Lottie JSON). ١٢ رياكشن متحرك | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
 | [overlays/broadcast](overlays/broadcast) | 12 broadcast overlays: letterbox, countdown, split screen, REC/LIVE frames, audio bars (Lottie JSON). ١٢ أوفرلاي ستايل بث | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
+| [sfx/chip-sounds](sfx/chip-sounds) | 12 retro 8-bit game sounds: laser, coin, hit, jump, explosion, bubble (WAV). ١٢ صوت ريترو ستايل الألعاب | CC0 1.0 | https://github.com/subsoap/chip-sounds |
 
 More free, openly licensed picks (linked only, not copied yet):
 
