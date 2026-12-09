@@ -54,6 +54,7 @@ These are not forks. The files are here, with the license of each one.
 | [fx/dctl-effects](fx/dctl-effects) | 12 DaVinci Resolve DCTL effects: halation, bleach bypass, film curves, halftone print, lens distortion, radial blur, vignette, dissolve. ١٢ تأثير DCTL لريزولف | MIT | https://github.com/thatcherfreeman/utility-dctls |
 | [backgrounds/matteflux](backgrounds/matteflux) | 12 animated background loops, 10s each at 1440p: nebula, mist, silk, linen, halation, projector, ripple (MP4). ١٢ خلفية متحركة للمونتاج | MIT | https://github.com/mertJF/matteflux |
 | [overlays/decay-textures](overlays/decay-textures) | 10 grunge, dust and scratch textures at 4272x2848 for overlay layers (PNG). ١٠ تكستشر تراب وتآكل | CC0 1.0 | https://github.com/darriagada/Decay-Textures |
+| [fx/print-shaders](fx/print-shaders) | 12 print, ink and paint looks: halftone, crosshatch, engraving, dither, paper, papercut, torn paper, sumi-e, watercolour, toon, ink (MIT WebGL shaders + 4 helper modules). ١٢ لوك طباعة ورسم وحبر | MIT | https://github.com/blakecyze/ittybitty-shaders |
 
 More free, openly licensed picks (linked only, not copied yet):
 
