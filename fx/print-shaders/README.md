@@ -5,25 +5,25 @@
 
 | File | What it is / ايه ده |
 |---|---|
-| 1-halftone.js | Image as print: one ink of dots, or four rotated CMYK screens. الصورة مطبوعة: حبر واحد نقط، أو أربع شاشات CMYK |
-| 2-crosshatch.js | Crosshatch pencil shading over the frame. تهشير قلم رصاص على الفريم |
-| 3-engraving.js | Engraved line shading, like old banknote art. نقش بخطوط زي رسومات العملات القديمة |
-| 4-dither.js | Bayer / ordered dithering to a small palette. ديزر مرتب على باليت صغير |
-| 5-dither-image.js | Dithers a still image into the frame. ديزر لصورة ثابتة جوه الفريم |
-| 6-paper.js | Paper surface: fibres, folds and grain. سطح ورق بألياف وثنيات وحبيبات |
-| 7-papercut.js | Layered paper-cut look with soft shadows. طبقات ورق مقطوع بظلال ناعمة |
-| 8-torn-paper.js | Torn paper edge reveal. كشف بحرف ورق مقطوع |
-| 9-sumi-e.js | Sumi-e ink wash. حبر سومي-إي |
-| 10-watercolour.js | Watercolour bleed and pooling. ألوان مائية بتسييح وتجميع |
-| 11-toon.js | Flat toon shading with outlines. توون مسطح بخطوط تحديد |
-| 12-ink.js | Ink bleed and bleed-through lines. حبر بيسيح وخطوط |
-| 13-runtime.js | Shared runner: mounts a shader on a canvas, handles size, time and pointer. المساعد المشترك: بيشغّل الشيدر على كانفس |
-| 14-texture.js | Helper that feeds an image, canvas or URL into a shader. مساعد بيدخّل صورة أو كانفس أو لينك للشيدر |
-| 15-pointer.js | Helper for pointer/touch position uniforms. مساعد لإحداثيات الماوس واللمس |
-| 16-glyphs.js | Helper for glyph (character) grids. مساعد لشبكة الحروف |
+| 9-halftone.js | Image as print: one ink of dots, or four rotated CMYK screens. الصورة مطبوعة: حبر واحد نقط، أو أربع شاشات CMYK |
+| 10-crosshatch.js | Crosshatch pencil shading over the frame. تهشير قلم رصاص على الفريم |
+| 11-engraving.js | Engraved line shading, like old banknote art. نقش بخطوط زي رسومات العملات القديمة |
+| 12-dither.js | Bayer / ordered dithering to a small palette. ديزر مرتب على باليت صغير |
+| 13-dither-image.js | Dithers a still image into the frame. ديزر لصورة ثابتة جوه الفريم |
+| 14-paper.js | Paper surface: fibres, folds and grain. سطح ورق بألياف وثنيات وحبيبات |
+| 15-papercut.js | Layered paper-cut look with soft shadows. طبقات ورق مقطوع بظلال ناعمة |
+| 16-torn-paper.js | Torn paper edge reveal. كشف بحرف ورق مقطوع |
+| 17-sumi-e.js | Sumi-e ink wash. حبر سومي-إي |
+| 18-watercolour.js | Watercolour bleed and pooling. ألوان مائية بتسييح وتجميع |
+| 19-toon.js | Flat toon shading with outlines. توون مسطح بخطوط تحديد |
+| 20-ink.js | Ink bleed and bleed-through lines. حبر بيسيح وخطوط |
+| 4-runtime.js | Shared runner: mounts a shader on a canvas, handles size, time and pointer. المساعد المشترك: بيشغّل الشيدر على كانفس |
+| 5-texture.js | Helper that feeds an image, canvas or URL into a shader. مساعد بيدخّل صورة أو كانفس أو لينك للشيدر |
+| 6-pointer.js | Helper for pointer/touch position uniforms. مساعد لإحداثيات الماوس واللمس |
+| 8-glyphs.js | Helper for glyph (character) grids. مساعد لشبكة الحروف |
 
-Every shader takes the frame plus its own options: `1-halftone.js` has `mode` (mono/cmyk), `shape` (dots, lines, squares, crosses), `size` and `angle`; `4-dither.js` has its matrix and palette; `10-watercolour.js` has bleed and edge knobs. Keep the numbered file names: the imports point at `./13-runtime.js` and the other helpers, so renaming a helper breaks the pack.
-كل شيدر بياخد الفريم وكمان إعداداته: `1-halftone.js` فيه `mode` (حبر واحد أو CMYK) و`shape` (نقط، خطوط، مربعات، صلبان) و`size` و`angle`؛ `4-dither.js` فيه المصفوفة والباليت؛ `10-watercolour.js` فيه التسييح والحواف. سيب أسماء الملفات بالأرقام زي ما هي: الـ imports بتشاور على `./13-runtime.js` وباقي المساعدين، فتغيير اسم مساعد بيكسر الباكدج.
+Every shader takes the frame plus its own options: `9-halftone.js` has `mode` (mono/cmyk), `shape` (dots, lines, squares, crosses), `size` and `angle`; `12-dither.js` has its matrix and palette; `18-watercolour.js` has bleed and edge knobs. Keep the numbered file names: the imports point at `./4-runtime.js` and the other helpers, so renaming a helper breaks the pack.
+كل شيدر بياخد الفريم وكمان إعداداته: `9-halftone.js` فيه `mode` (حبر واحد أو CMYK) و`shape` (نقط، خطوط، مربعات، صلبان) و`size` و`angle`؛ `12-dither.js` فيه المصفوفة والباليت؛ `18-watercolour.js` فيه التسييح والحواف. سيب أسماء الملفات بالأرقام زي ما هي: الـ imports بتشاور على `./4-runtime.js` وباقي المساعدين، فتغيير اسم مساعد بيكسر الباكدج.
 
-- License / الرخصة: MIT (see 17-LICENSE-MIT-ittybitty.txt), Copyright (c) 2026 Blake.
+- License / الرخصة: MIT (see 21-LICENSE-MIT-ittybitty.txt), Copyright (c) 2026 Blake.
 - Source / المصدر: https://github.com/blakecyze/ittybitty-shaders (75 shaders, MIT, each one a small ES module).
