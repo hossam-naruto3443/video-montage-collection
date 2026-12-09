@@ -52,6 +52,7 @@ These are not forks. The files are here, with the license of each one.
 | [luts/motion-pack-looks](luts/motion-pack-looks) | 12 cinematic colour LUTs: teal-orange, bleach bypass, blue hour, golden hour, noir, neon night, sepia (cube). ١٢ لوك لون سينمائي | CC0 1.0 | https://github.com/ANVEAI/motion-pack |
 | [music/beds](music/beds) | 12 royalty-free music beds: lo-fi jazz, cinematic drone, trailer arc, DnB, chiptune (MP3 loops). ١٢ موسيقى خلفية للمونتاج | CC0 1.0 | https://github.com/ANVEAI/motion-pack |
 | [fx/dctl-effects](fx/dctl-effects) | 12 DaVinci Resolve DCTL effects: halation, bleach bypass, film curves, halftone print, lens distortion, radial blur, vignette, dissolve. ١٢ تأثير DCTL لريزولف | MIT | https://github.com/thatcherfreeman/utility-dctls |
+| [backgrounds/matteflux](backgrounds/matteflux) | 12 animated background loops, 10s each at 1440p: nebula, mist, silk, linen, halation, projector, ripple (MP4). ١٢ خلفية متحركة للمونتاج | MIT | https://github.com/mertJF/matteflux |
 
 More free, openly licensed picks (linked only, not copied yet):
 
