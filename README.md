@@ -56,6 +56,7 @@ These are not forks. The files are here, with the license of each one.
 | [overlays/decay-textures](overlays/decay-textures) | 10 grunge, dust and scratch textures at 4272x2848 for overlay layers (PNG). ١٠ تكستشر تراب وتآكل | CC0 1.0 | https://github.com/darriagada/Decay-Textures |
 | [fx/print-shaders](fx/print-shaders) | 12 print, ink and paint looks: halftone, crosshatch, engraving, dither, paper, papercut, torn paper, sumi-e, watercolour, toon, ink (MIT WebGL shaders + 4 helper modules). ١٢ لوك طباعة ورسم وحبر | MIT | https://github.com/blakecyze/ittybitty-shaders |
 | [transitions/xfade-easing](transitions/xfade-easing) | FFmpeg xfade expressions: 197 transitions and 87 easing curves, ready to paste (rgb24 and yuv420p, inline and script forms). ١٩٧ ترانزيشن و٨٧ إيزينج جاهزين لـ FFmpeg | MIT | https://github.com/scriptituk/xfade-easing |
+| [fonts/title-faces](fonts/title-faces) | 12 display fonts for titles and lower thirds: Anton, Bebas Neue, Archivo Black, Righteous, Monoton, Bungee, Rubik Mono One, Chakra Petch, Paytone One, plus variable Antonio, Syne and Unbounded (TTF). ١٢ خط عناوين | SIL OFL 1.1 | https://github.com/google/fonts |
 
 More free, openly licensed picks (linked only, not copied yet):
 
