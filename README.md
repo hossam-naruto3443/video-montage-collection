@@ -60,6 +60,7 @@ Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL
 | [fx/print-shaders](fx/print-shaders) | 12 print, ink and paint looks: halftone, crosshatch, engraving, dither, paper, papercut, torn paper, sumi-e, watercolour, toon, ink (MIT WebGL shaders + 4 helper modules). ١٢ لوك طباعة ورسم وحبر | MIT | https://github.com/blakecyze/ittybitty-shaders |
 | [transitions/xfade-easing](transitions/xfade-easing) | FFmpeg xfade expressions: 197 transitions and 87 easing curves, ready to paste (rgb24 and yuv420p, inline and script forms). ١٩٧ ترانزيشن و٨٧ إيزينج جاهزين لـ FFmpeg | MIT | https://github.com/scriptituk/xfade-easing |
 | [fonts/title-faces](fonts/title-faces) | 12 display fonts for titles and lower thirds: Anton, Bebas Neue, Archivo Black, Righteous, Monoton, Bungee, Rubik Mono One, Chakra Petch, Paytone One, plus variable Antonio, Syne and Unbounded (TTF). ١٢ خط عناوين | SIL OFL 1.1 | https://github.com/google/fonts |
+| [overlays/polyhaven-textures](overlays/polyhaven-textures) | 8 CC0 textures at 2048px for overlay and blend layers: linen, denim, old wallpaper, plaster, concrete, carpet, marble (JPG). ٨ تكستشرات أوفرلاي | CC0 1.0 | https://polyhaven.com/textures |
 
 More free, openly licensed picks (linked only, not copied yet):
 
