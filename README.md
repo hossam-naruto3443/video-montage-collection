@@ -35,6 +35,9 @@ Licenses belong to each original author. Check each repo before reuse. الرخ�
 
 These are not forks. The files are here, with the license of each one.
 
+Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL OFL 1.1. Each folder carries its own license file, and the License column above says which one. OFL fonts may be used, embedded and redistributed freely, including commercially, but the font files cannot be sold on their own.
+الرخص المقبولة: MIT و CC0 و CC BY و SIL OFL 1.1. كل فولدر فيه ملف الرخصة بتاعه، وعمود الرخصة فوق بيقول هي ايه. خطوط OFL ممكن تستخدمها وتضمّنها وتوزّعها بحرية، حتى تجارياً، بس ممنوع تبيع ملفات الخط لوحدها.
+
 | Folder | What it is / ايه ده | License | Original |
 |---|---|---|---|
 | [luts/slaycamera](luts/slaycamera) | 5 cinematic .cube LUTs (amber, fade, neon, film, portrait). 5 لوتس سينمائية | CC BY 4.0, credit slay (slaycamera.com) | https://github.com/slaycamera/luts |
