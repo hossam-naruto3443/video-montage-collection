@@ -1,0 +1,13 @@
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Source: https://opengameart.org/content/particle-pack-80-sprites
+Author: Kenney Vleugels (kenney.nl), with credit for filter templates to
+Indigo Ray, Craig Nisbet, Zoltan Erdokovy, Heliagon, ThreeDee, Killst4r and Tim2501.
+Pack license as stated in the pack's License.txt: CC0.
+
+No attribution is required. These files may be used, modified and
+redistributed for any purpose, including commercial work.
+The 11 PNGs here are a subset of the pack's 96 sprites, converted from
+white-on-black squares to alpha (luminance -> alpha) so they composite
+directly as overlays. Sizes unchanged at 512x512.
