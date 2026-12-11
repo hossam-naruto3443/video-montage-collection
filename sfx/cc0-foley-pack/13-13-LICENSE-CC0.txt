@@ -1,0 +1,11 @@
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Source: https://opengameart.org/content/100-cc0-sfx
+Author: rubberduck (OpenGameArt.org)
+Pack license as stated on the source page: CC0
+
+No attribution is required. These files may be used, modified and
+redistributed for any purpose, including commercial work.
+The 12 WAVs here are format conversions (OGG Vorbis -> mono 44.1 kHz WAV)
+of a subset of the original 100-file pack.
