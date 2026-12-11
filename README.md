@@ -63,6 +63,7 @@ Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL
 | [overlays/polyhaven-textures](overlays/polyhaven-textures) | 8 CC0 textures at 2048px for overlay and blend layers: linen, denim, old wallpaper, plaster, concrete, carpet, marble (JPG). ٨ تكستشرات أوفرلاي | CC0 1.0 | https://polyhaven.com/textures |
 | [sfx/cc0-foley-pack](sfx/cc0-foley-pack) | 12 short real-world sound effects: impacts, slam, explosion, glass break, metal clang, noise texture, switch click, paper, spring, gong (mono 44.1 kHz WAV). ١٢ مؤثر صوتي واقعي قصير | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx |
 | [sfx/swishes](sfx/swishes) | 13 very short swish/whoosh sounds for cut accents, whip pans and text snaps (stereo 44.1 kHz 24-bit WAV). ١٣ صوت سوّيش قصير | CC0 1.0 | https://opengameart.org/content/swishes-sound-pack |
+| [overlays/kenney-particles](overlays/kenney-particles) | 11 particle and light overlays at 512x512 PNG with alpha: smoke, sparks, flare, glow, light trace, dust, scorch, scratch, swirl. ١١ أوفرلاي بارتيكل وإضاءة | CC0 1.0 | https://opengameart.org/content/particle-pack-80-sprites |
 
 More free, openly licensed picks (linked only, not copied yet):
 
