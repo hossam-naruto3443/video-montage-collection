@@ -1,0 +1,10 @@
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Source: https://opengameart.org/content/swishes-sound-pack
+Author: artisticdude (OpenGameArt.org)
+Pack license as stated on the source page: CC0
+
+No attribution is required. These files may be used, modified and
+redistributed for any purpose, including commercial work.
+All 13 WAVs are the originals from the source zip (stereo 44.1 kHz 24-bit).
