@@ -1,0 +1,14 @@
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Source: https://www.lightframes.si/free-presets-luts
+Author: Lightframes (lightframes.si)
+License as stated on the source page: CC0-1.0 ("released under CC0-1.0.
+Use, remix and share without attribution."), updated 5 November 2026.
+Each .cube file also carries the line "Generated from documented sRGB
+transforms; CC0-1.0" in its header.
+
+No attribution is required. These files may be used, modified and
+redistributed for any purpose, including commercial work.
+The 8 LUTs here are the .cube files from the pack, unmodified
+(33^3 grid, sRGB to sRGB).
