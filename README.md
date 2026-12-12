@@ -24,6 +24,14 @@ Collection of GitHub projects for video montage/editing and photo styles/presets
 
 | Repo | What it is / ايه ده | Original |
 |---|---|---|
+
+مجموعة مشاريع من GitHub للمونتاج والفيديو وستايلات وبريسيتات الصور. كل مشروع هنا نسخة (Fork) من الأصل، والرابط الأصلي جنب كل واحد.
+Collection of GitHub projects for video montage/editing and photo styles/presets. Each one is a fork; the original is linked.
+
+## Video montage / مونتاج فيديو
+
+| Repo | What it is / ايه ده | Original |
+|---|---|---|
 | capcut-cli | Unofficial CLI to edit CapCut and JianYing projects: subtitles, timing, speed, volume. أداة سطر أوامر لتعديل مشاريع كاب كات | https://github.com/renezander030/capcut-cli |
 | moviepy | Video editing with Python (cuts, concat, effects, GIF). مونتاج بالبايثون | https://github.com/Zulko/moviepy |
 | video-montage | Montage editor driven from Claude Code: analyzes footage and builds the cut. مونتاج تلقائي | https://github.com/gitmir-hello/video-montage |
