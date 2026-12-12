@@ -10,6 +10,17 @@ Collection of GitHub projects for video montage/editing and photo styles/presets
 | capcut-cli | Unofficial CLI to edit CapCut and JianYing projects: subtitles, timing, speed, volume. أداة سطر أوامر لتعديل مشاريع كاب كات | https://github.com/renezander030/capcut-cli |
 | moviepy | Video editing with Python (cuts, concat, effects, GIF). مونتاج بالبايثون | https://github.com/Zulko/moviepy |
 | video-montage | Montage editor driven from Claude Code: analyzes footage and builds the cut. مونتاج تلقائي | https://github.com/gitmir-hello/video-montage |
+
+مجموعة مشاريع من GitHub للمونتاج والفيديو وستايلات وبريسيتات الصور. كل مشروع هنا نسخة (Fork) من الأصل، والرابط الأصلي جنب كل واحد.
+Collection of GitHub projects for video montage/editing and photo styles/presets. Each one is a fork; the original is linked.
+
+## Video montage / مونتاج فيديو
+
+| Repo | What it is / ايه ده | Original |
+|---|---|---|
+| capcut-cli | Unofficial CLI to edit CapCut and JianYing projects: subtitles, timing, speed, volume. أداة سطر أوامر لتعديل مشاريع كاب كات | https://github.com/renezander030/capcut-cli |
+| moviepy | Video editing with Python (cuts, concat, effects, GIF). مونتاج بالبايثون | https://github.com/Zulko/moviepy |
+| video-montage | Montage editor driven from Claude Code: analyzes footage and builds the cut. مونتاج تلقائي | https://github.com/gitmir-hello/video-montage |
 | ClipForge | Local tool that auto-edits clips into beat-synced montages. مونتاج على الايقاع | https://github.com/Mundis-Emporium/ClipForge |
 | after-effects-motion-prompts | After Effects motion-design demos with prompts and reusable ideas. افكار موشن جرافيك | https://github.com/cth9191/after-effects-motion-prompts |
 
@@ -65,6 +76,7 @@ Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL
 | [sfx/cc0-foley-pack](sfx/cc0-foley-pack) | 12 short real-world sound effects: impacts, slam, explosion, glass break, metal clang, noise texture, switch click, paper, spring, gong (mono 44.1 kHz WAV). ١٢ مؤثر صوتي واقعي قصير | CC0 1.0 | https://opengameart.org/content/100-cc0-sfx |
 | [sfx/swishes](sfx/swishes) | 13 very short swish/whoosh sounds for cut accents, whip pans and text snaps (stereo 44.1 kHz 24-bit WAV). ١٣ صوت سوّيش قصير | CC0 1.0 | https://opengameart.org/content/swishes-sound-pack |
 | [overlays/kenney-particles](overlays/kenney-particles) | 11 particle and light overlays at 512x512 PNG with alpha: smoke, sparks, flare, glow, light trace, dust, scorch, scratch, swirl. ١١ أوفرلاي بارتيكل وإضاءة | CC0 1.0 | https://opengameart.org/content/particle-pack-80-sprites |
+| [music/indie-loops](music/indie-loops) | 12 retro game-style music loops (MP3): heavy metal chiptune, action stages, battle theme, menu loops, sports loops, space upbeat, storytime. ١٢ لوب موسيقى تشيبتيون | CC0 1.0 | https://opengameart.org/content/12-music-loops |
 
 More free, openly licensed picks (linked only, not copied yet):
 
