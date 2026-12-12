@@ -1,0 +1,11 @@
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Source: https://opengameart.org/content/12-music-loops
+Author: SubspaceAudio (OpenGameArt.org)
+Pack license as stated on the source page: CC0
+
+No attribution is required. These files may be used, modified and
+redistributed for any purpose, including commercial work.
+The 12 MP3s are format conversions of the pack's 12 OGG loops
+(192 kbps, or 128/96 kbps for the three longest tracks).
