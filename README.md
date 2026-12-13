@@ -11,6 +11,18 @@ Collection of GitHub projects for video montage/editing and photo styles/presets
 | moviepy | Video editing with Python (cuts, concat, effects, GIF). مونتاج بالبايثون | https://github.com/Zulko/moviepy |
 | video-montage | Montage editor driven from Claude Code: analyzes footage and builds the cut. مونتاج تلقائي | https://github.com/gitmir-hello/video-montage |
 | ClipForge | Local tool that auto-edits clips into beat-synced montages. مونتاج على الايقاع | https://github.com/Mundis-Emporium/ClipForge |
+
+مجموعة مشاريع من GitHub للمونتاج والفيديو وستايلات وبريسيتات الصور. كل مشروع هنا نسخة (Fork) من الأصل، والرابط الأصلي جنب كل واحد.
+Collection of GitHub projects for video montage/editing and photo styles/presets. Each one is a fork; the original is linked.
+
+## Video montage / مونتاج فيديو
+
+| Repo | What it is / ايه ده | Original |
+|---|---|---|
+| capcut-cli | Unofficial CLI to edit CapCut and JianYing projects: subtitles, timing, speed, volume. أداة سطر أوامر لتعديل مشاريع كاب كات | https://github.com/renezander030/capcut-cli |
+| moviepy | Video editing with Python (cuts, concat, effects, GIF). مونتاج بالبايثون | https://github.com/Zulko/moviepy |
+| video-montage | Montage editor driven from Claude Code: analyzes footage and builds the cut. مونتاج تلقائي | https://github.com/gitmir-hello/video-montage |
+| ClipForge | Local tool that auto-edits clips into beat-synced montages. مونتاج على الايقاع | https://github.com/Mundis-Emporium/ClipForge |
 | after-effects-motion-prompts | After Effects motion-design demos with prompts and reusable ideas. افكار موشن جرافيك | https://github.com/cth9191/after-effects-motion-prompts |
 
 ## LUTs and color grading / الوان وLUT
@@ -67,6 +79,7 @@ Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL
 | [overlays/kenney-particles](overlays/kenney-particles) | 11 particle and light overlays at 512x512 PNG with alpha: smoke, sparks, flare, glow, light trace, dust, scorch, scratch, swirl. ١١ أوفرلاي بارتيكل وإضاءة | CC0 1.0 | https://opengameart.org/content/particle-pack-80-sprites |
 | [music/indie-loops](music/indie-loops) | 12 retro game-style music loops (MP3): heavy metal chiptune, action stages, battle theme, menu loops, sports loops, space upbeat, storytime. ١٢ لوب موسيقى تشيبتيون | CC0 1.0 | https://opengameart.org/content/12-music-loops |
 | [luts/lightframes](luts/lightframes) | 8 clean photo looks as 33-point .cube LUTs (sRGB to sRGB): coastal mist, ember portrait, golden hour glow, ink stone, midnight city, rose fade, sage garden, silver rain. ٨ لوكات ألوان بصيغة .cube | CC0 1.0 | https://www.lightframes.si/free-presets-luts |
+| [grain/noise-textures](grain/noise-textures) | 12 seamless 1024x1024 grain, noise and texture plates: film grain light/mid/heavy, dust and scratches, fractal noise, halftone dots, scanlines, paper fibre, brushed metal (JPG). ١٢ تكستشر جرين ونويز | CC0 1.0 | https://motionlab.one/assets/grain-noise-textures-12 |
 
 More free, openly licensed picks (linked only, not copied yet):
 
