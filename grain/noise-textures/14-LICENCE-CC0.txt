@@ -1,0 +1,13 @@
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Source: https://motionlab.one/assets/grain-noise-textures-12
+Author: MOTION/LAB (motionlab.one)
+License as stated on the source page: CC0-1.0 - "Original work by MOTION/LAB,
+synthesised procedurally from a seeded generator and released under CC0 1.0 -
+no attribution required."
+
+No attribution is required. These files may be used, modified and
+redistributed for any purpose, including commercial work.
+The 12 JPGs here are the pack's 12 WebP textures converted to 8-bit
+grayscale JPG at quality 92, at the original 1024x1024 size.
