@@ -1,0 +1,14 @@
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Source: https://clipabay.com/free-sound-effects
+Author: Black Ribbon Studios (Clipabay)
+License as stated in the pack's own LICENSE.txt: CC0 1.0 -
+"Black Ribbon Studios has waived all copyright and related or neighbouring
+rights to the sound files in this pack. You can copy, modify, distribute and
+use them, even for commercial purposes, all without asking permission."
+
+No attribution is required. These files may be used, modified and
+redistributed for any purpose, including commercial work.
+The 12 WAVs here are the "Comedy" folder of the pack, unmodified apart from
+lower-case file names.
