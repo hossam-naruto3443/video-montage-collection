@@ -74,6 +74,7 @@ Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL
 | [sfx/interface](sfx/interface) | 22 interface sounds: clicks, taps, pops, toggles, typing, notification, message sent and received, like, ding, success, error buzz, wrong answer, censor bleep, camera shutter, countdown beeps, alarm, phone vibrate (stereo WAV). ٢٢ صوت واجهة ويوزر إنتيرفيس | CC0 1.0 | https://clipabay.com/free-sound-effects |
 | [sfx/ambience](sfx/ambience) | 11 ambience and foley beds: rain, thunder, ocean waves, stream, wind, birds, campfire, footsteps, door knock, clock ticking, heartbeat (stereo WAV). ١١ صوت أمبينس ومحيط | CC0 1.0 | https://clipabay.com/free-sound-effects |
 | [sfx/reaction-stingers](sfx/reaction-stingers) | 17 reaction and broadcast stingers: ta-da, fanfare, applause, air horn, cash register, drum roll, cymbal, gong, church bell, harp glissando, magic sparkle, dun dun dun, fail, suspense, horror, siren, news intro (stereo WAV). ١٧ ستينجر رياكشن وبث | CC0 1.0 | https://clipabay.com/free-sound-effects |
+| [titles/lower-thirds](titles/lower-thirds) | 12 Lottie lower thirds and title bars at 30 fps: breaking news, minimal line, modern bar, neon outline, frosted glass, interview name plus role, social handle, sports stat, podcast guest, full-width news ticker, brush stroke title, bold plate title (JSON). ١٢ لوور ثيرد وتايتل بار Lottie | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
 
 More free, openly licensed picks (linked only, not copied yet):
 
