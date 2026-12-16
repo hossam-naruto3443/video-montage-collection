@@ -77,6 +77,7 @@ Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL
 | [titles/lower-thirds](titles/lower-thirds) | 12 Lottie lower thirds and title bars at 30 fps: breaking news, minimal line, modern bar, neon outline, frosted glass, interview name plus role, social handle, sports stat, podcast guest, full-width news ticker, brush stroke title, bold plate title (JSON). ١٢ لوور ثيرد وتايتل بار Lottie | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
 | [fonts/league](fonts/league) | 7 display fonts from The League of Moveable Type: Chunk Five (slab), Blackout (fat caps), Knewave (brush), Orbitron (tech), Ostrich Sans (condensed), League Script (handwritten), League Spartan (geometric sans) - OTF/TTF. ٧ خطوط عرض لاتينية | SIL OFL 1.1 | https://github.com/theleagueof |
 | [music/loops-oga](music/loops-oga) | 9 seamless CC0 music loops from OpenGameArt (obscure music): cave ambience, four loopable beds, four two-bar step loops in bright and dark versions, MP3 128 kbps, 0:10 to 2:00. ٩ لوبات موسيقية CC0 | CC0 1.0 | https://opengameart.org/content/pack-of-loopable-game-music |
+| [fonts/arabic](fonts/arabic) | 10 Arabic and Latin font families for Arabic titles and captions: Cairo, Tajawal, Almarai, Amiri, Changa, Reem Kufi, Kufam, Lalezar, Lemonada, Mada (TTF, six of them variable). ١٠ خطوط عربية للعناوين والكابشن | SIL OFL 1.1 | https://github.com/google/fonts/tree/main/ofl |
 
 More free, openly licensed picks (linked only, not copied yet):
 
