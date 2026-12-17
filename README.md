@@ -79,6 +79,7 @@ Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL
 | [music/loops-oga](music/loops-oga) | 9 seamless CC0 music loops from OpenGameArt (obscure music): cave ambience, four loopable beds, four two-bar step loops in bright and dark versions, MP3 128 kbps, 0:10 to 2:00. ٩ لوبات موسيقية CC0 | CC0 1.0 | https://opengameart.org/content/pack-of-loopable-game-music |
 | [fonts/arabic](fonts/arabic) | 10 Arabic and Latin font families for Arabic titles and captions: Cairo, Tajawal, Almarai, Amiri, Changa, Reem Kufi, Kufam, Lalezar, Lemonada, Mada (TTF, six of them variable). ١٠ خطوط عربية للعناوين والكابشن | SIL OFL 1.1 | https://github.com/google/fonts/tree/main/ofl |
 | [luts/clipabay](luts/clipabay) | 16 colour grading LUTs (33-point .cube) for Rec.709 footage: Warm Film, Teal and Orange, Cool Morning, Golden Hour, Faded Matte, Forest Moody, Classic BW, Noir BW, Vintage 70s, Bleach Bypass, Clean Punch, Night Blue, Soft Pastel, Neon Night, Rich Slide, Sepia. ١٦ LUT CC0 للتلوين | CC0 1.0 | https://clipabay.com/free-luts |
+| [transitions/lottie](transitions/lottie) | 12 Lottie transitions at 1920x1080, 30 fps, about 1.5 s each: brush reveal, circle iris, clock wipe, glitch blocks, ink splash, paper tear, pixel dissolve, diagonal shape wipe, slash cut, split doors, stripes sweep, zoom burst (JSON). ١٢ ترانزيشن Lottie | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
 
 More free, openly licensed picks (linked only, not copied yet):
 
