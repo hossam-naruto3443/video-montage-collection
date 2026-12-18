@@ -81,6 +81,7 @@ Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL
 | [luts/clipabay](luts/clipabay) | 16 colour grading LUTs (33-point .cube) for Rec.709 footage: Warm Film, Teal and Orange, Cool Morning, Golden Hour, Faded Matte, Forest Moody, Classic BW, Noir BW, Vintage 70s, Bleach Bypass, Clean Punch, Night Blue, Soft Pastel, Neon Night, Rich Slide, Sepia. ١٦ LUT CC0 للتلوين | CC0 1.0 | https://clipabay.com/free-luts |
 | [transitions/lottie](transitions/lottie) | 12 Lottie transitions at 1920x1080, 30 fps, about 1.5 s each: brush reveal, circle iris, clock wipe, glitch blocks, ink splash, paper tear, pixel dissolve, diagonal shape wipe, slash cut, split doors, stripes sweep, zoom burst (JSON). ١٢ ترانزيشن Lottie | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
 | [overlays/device-frames](overlays/device-frames) | 11 animated Lottie device frames at 30 fps, 2 s each: iPhone, Galaxy, Pixel, iPad, Apple Watch, MacBook, monitor, TV, browser window, macOS window, Windows 11 window (JSON). ١١ فريم جهاز متحرك | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
+| [transitions/mask-clips](transitions/mask-clips) | 12 luma-matte transition clips at 1920x1080, 30 fps, white shape on black: barcode, checker, circle, clock, curtain, grainy dissolve, iris, melt, mosaic, slash, horizontal split, TV static (MP4). ١٢ كليب ترانزيشن Luma Matte | CC0 1.0 | https://opengameart.org/content/animated-transitions-pack |
 
 More free, openly licensed picks (linked only, not copied yet):
 
