@@ -83,6 +83,7 @@ Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL
 | [overlays/device-frames](overlays/device-frames) | 11 animated Lottie device frames at 30 fps, 2 s each: iPhone, Galaxy, Pixel, iPad, Apple Watch, MacBook, monitor, TV, browser window, macOS window, Windows 11 window (JSON). ١١ فريم جهاز متحرك | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
 | [transitions/mask-clips](transitions/mask-clips) | 12 luma-matte transition clips at 1920x1080, 30 fps, white shape on black: barcode, checker, circle, clock, curtain, grainy dissolve, iris, melt, mosaic, slash, horizontal split, TV static (MP4). ١٢ كليب ترانزيشن Luma Matte | CC0 1.0 | https://opengameart.org/content/animated-transitions-pack |
 | [overlays/social-ui](overlays/social-ui) | 12 animated Lottie UI pieces at 30 fps: WhatsApp, iMessage and Messenger chat windows and bubbles, TikTok and Shorts overlays, Instagram and X post cards, notification banner, story poll sticker, cursor click (JSON). ١٢ أنيميشن واجهة سوشيال وشات | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
+| [sfx/material-impacts](sfx/material-impacts) | 15 Kenney impact sounds, one per material: bell, glass heavy and light, metal heavy and light, mining, plank, plate heavy and light, punch heavy and medium, soft heavy, tin, wood heavy and light (mono 44.1 kHz WAV). ١٥ صوت إمباكت مواد | CC0 1.0 | https://codexve.cn/en/asset/impact-sounds/ |
 
 More free, openly licensed picks (linked only, not copied yet):
 
