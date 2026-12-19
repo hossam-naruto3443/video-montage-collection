@@ -86,6 +86,7 @@ Accepted licenses / الرخص المقبولة: MIT, CC0 1.0, CC BY 4.0 and SIL
 | [sfx/material-impacts](sfx/material-impacts) | 15 Kenney impact sounds, one per material: bell, glass heavy and light, metal heavy and light, mining, plank, plate heavy and light, punch heavy and medium, soft heavy, tin, wood heavy and light (mono 44.1 kHz WAV). ١٥ صوت إمباكت مواد | CC0 1.0 | https://codexve.cn/en/asset/impact-sounds/ |
 | [sfx/footsteps](sfx/footsteps) | 15 Kenney footstep sounds, three variants each on carpet, concrete, grass, snow and wood (mono 44.1 kHz WAV). ١٥ صوت خطوة على ٥ أرضيات | CC0 1.0 | https://cdn.codexve.cn/impact-sounds/impact-sounds.zip |
 | [reactions/meme-fx](reactions/meme-fx) | 18 animated Lottie meme effects at 30 fps: bonk mallet, confused maths, dramatic zoom vignette, this-is-fine flames, galaxy brain, endless spinner, pointing arrows, NPC glitch, record scratch freeze, sad confetti, sad rain cloud, suspicious eyes, sunglasses drop, to-be-continued arrow, vine boom rings, wasted stripe, error popup (JSON). ١٨ إفكت ميمز | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
+| [overlays/game-hud](overlays/game-hud) | 14 animated Lottie game-HUD elements at 30 fps: crosshair, hitmarker, health and boss bars, XP bar, combo meter, kill feed, achievement toast, level up, loot beam, minimap ping, victory crown, pixel explosion, controller prompts (JSON). ١٤ إفكت HUD جيمنج | CC0 1.0 | https://github.com/CutWire-Studios/Drift-Assets |
 
 More free, openly licensed picks (linked only, not copied yet):
 
