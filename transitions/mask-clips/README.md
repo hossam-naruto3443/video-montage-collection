@@ -1,7 +1,7 @@
 # Luma-matte transition clips (CC0) / كليب ترانزيشن للـ Luma Matte
 
-12 transition clips rendered from the CC0 Screaming Brain Studios mask pack: 1920x1080, 30 fps, H.264, white shape on black, 0.5-0.9 seconds. Use one as a luma matte on the cut between two clips, or drop it on top with Screen blend.
-١٢ كليب ترانزيشن معمولين من باكج ماسكات CC0 من Screaming Brain Studios: ١٩٢٠×١٠٨٠، ٣٠ فريم، H.264، شكل أبيض على أسود، من نصف لثانية لتسع أعشارها. استخدمه Luma Matte على القطة بين كليبين، أو حطه فوق بـ Screen.
+24 transition clips rendered from the CC0 Screaming Brain Studios mask pack: 1920x1080, 30 fps, H.264, white shape on black, 0.5-0.9 seconds. Use one as a luma matte on the cut between two clips, or drop it on top with Screen blend.
+٢٤ كليب ترانزيشن معمولين من باكج ماسكات CC0 من Screaming Brain Studios: ١٩٢٠×١٠٨٠، ٣٠ فريم، H.264، شكل أبيض على أسود، من نصف لثانية لتسع أعشارها. استخدمه Luma Matte على القطة بين كليبين، أو حطه فوق بـ Screen.
 
 | File | Frames / الفريمات | Transition / الترانزيشن |
 |---|---|---|
@@ -17,6 +17,19 @@
 | Slash-001.mp4 | 16 | Slash line. خط سلاش |
 | SplitH-001.mp4 | 18 | Horizontal split. فتح أفقي |
 | Television-001.mp4 | 16 | TV static switch. تقليب تلفزيون |
+
+| Iris-001.mp4 | 16 | Iris from the first set. آيريس من المجموعة الأولى |
+| Star-003.mp4 | 17 | Star wipe. مسحة نجمة |
+| Wedge-001.mp4 | 18 | Wedge wipe. مسحة وتد |
+| WipeLeft-001.mp4 | 18 | Wipe to the left. مسحة للشمال |
+| WipeRight-001.mp4 | 18 | Wipe to the right. مسحة لليمين |
+| WipeUp-001.mp4 | 18 | Wipe up. مسحة لفوق |
+| WipeDown-001.mp4 | 18 | Wipe down. مسحة تحت |
+| ZoomIn.mp4 | 18 | Zoom in. زووم إن |
+| ZoomOut.mp4 | 18 | Zoom out. زووم أوت |
+| Mosaic-004.mp4 | 17 | Mosaic tiles, second set. موزاييك المجموعة التانية |
+| Pinwheel-002.mp4 | 17 | Pinwheel spin. بينويل بيلف |
+| Melt-003.mp4 | 14 | Melt, third set. سيلان المجموعة التالتة |
 
 - License / الرخصة: CC0 1.0, public domain, no credit needed. شوف LICENCE-CC0.txt.
 - Source / المصدر: https://opengameart.org/content/animated-transitions-pack by Screaming Brain Studios, CC0 (their licence file says CC0/Public Domain).
