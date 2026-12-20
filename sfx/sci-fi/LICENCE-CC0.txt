@@ -1,0 +1,13 @@
+SOUNDS IN THIS FOLDER / الأصوات في الفولدر
+
+All 16 files come from the "50 CC0 Sci-Fi SFX" pack on OpenGameArt.
+Source page: https://opengameart.org/content/50-cc0-sci-fi-sfx
+Direct zip: https://opengameart.org/sites/default/files/sci-fi-sfx.zip
+The page lists the pack as CC0 1.0; the zip itself carries no licence file,
+so this note is the licence record for the folder.
+
+CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The sounds were converted from the pack's OGG Vorbis originals: one-shots to
+mono 44.1 kHz WAV, loops to MP3 128 kbps. No other change was made.
